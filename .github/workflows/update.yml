@@ -33,6 +33,10 @@ jobs:
           path: temp/
           key: temp-dir
 
+      - name: Install unzip
+        shell: pwsh
+        run: choco install unzip --no-progress --yes
+
       - name: Set up Rokit
         uses: CompeyDev/setup-rokit@v0.1.2
 
